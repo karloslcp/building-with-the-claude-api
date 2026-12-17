@@ -2,48 +2,48 @@
   {
     "prompt_inputs": {
       "height": "178 cm",
-      "weight": "72 kg",
-      "goal": "Marathon preparation with carbohydrate loading for high-endurance performance requiring 3000+ calories",
-      "restrictions": "None"
-    },
-    "solution_criteria": [
-      "Meal plan totals 3000+ calories with emphasis on complex carbohydrates for sustained energy",
-      "Includes 4-5 meals/snacks distributed throughout the day for consistent fueling",
-      "Compact and concise format suitable for quick reference on race day"
-    ],
-    "task_description": "Write a compact, consice 1 day meal plan for an athlete",
-    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 3000+ calories with emphasis on carbohydrate loading and sustained energy sources"
-  },
-  {
-    "prompt_inputs": {
-      "height": "180 cm",
-      "weight": "90 kg",
-      "goal": "Muscle recovery and strength gains with pre/post-workout nutrition optimization",
-      "restrictions": "No dairy"
-    },
-    "solution_criteria": [
-      "Meal plan covers full day with 4-5 meals spaced appropriately",
-      "Includes protein-focused meals with specific timing around workout window",
-      "Respects no-dairy restriction throughout all meals",
-      "Compact and concise format (suitable for quick reference)"
-    ],
-    "task_description": "Write a compact, consice 1 day meal plan for an athlete",
-    "scenario": "Testing with a strength/power athlete (weightlifter) needing protein-focused meals with specific timing around workout windows for muscle recovery"
-  },
-  {
-    "prompt_inputs": {
-      "height": "183 cm",
-      "weight": "78 kg",
-      "goal": "Optimize performance and recovery for soccer training with moderate intensity sessions in morning and evening",
+      "weight": "68 kg",
+      "goal": "Marathon training with high carbohydrate intake and proper meal timing around 2-hour morning run",
       "restrictions": "Vegetarian, no nuts"
     },
     "solution_criteria": [
-      "Meal plan covers all three meals plus pre/post-training snacks with appropriate timing around training sessions",
-      "Includes balanced macronutrients (carbohydrates for energy, adequate protein for recovery, healthy fats) suitable for a 78kg athlete",
-      "All meals and snacks are vegetarian and nut-free",
-      "Plan is concise and practical, fitting on a single page or brief format"
+      "Meal plan covers full day with breakfast, pre-run fuel, post-run recovery meal, lunch, snacks, and dinner",
+      "High carbohydrate focus with at least 60% of calories from carbs to support endurance training",
+      "Includes specific timing for meals around the 2-hour morning training session (pre-run and post-run meals)",
+      "All meals and snacks are vegetarian and nut-free, with no restricted ingredients"
     ],
     "task_description": "Write a compact, consice 1 day meal plan for an athlete",
-    "scenario": "Testing with a mixed-sport athlete (soccer player) requiring balanced macro/micronutrients with flexibility for training session timing and intensity variations"
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring high carbohydrate intake and specific timing around training sessions"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "90",
+      "goal": "muscle building and strength gains",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 4 meals with protein distributed across each meal (minimum 30g per meal)",
+      "Total daily calories support a caloric surplus appropriate for muscle building",
+      "Plan is presented in compact format with clear meal timing and macronutrient breakdown"
+    ],
+    "task_description": "Write a compact, consice 1 day meal plan for an athlete",
+    "scenario": "Testing with a strength/muscle-building athlete (weightlifter) emphasizing protein distribution and caloric surplus across fewer, larger meals"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "68",
+      "goal": "Endurance performance for 3-hour cycling event",
+      "restrictions": "Vegan (no animal products)"
+    },
+    "solution_criteria": [
+      "Meal plan is compact and covers all meals for one day",
+      "All foods are plant-based with adequate protein sources for recovery",
+      "Includes pre-ride, during-ride, and post-ride nutrition timing",
+      "Realistic and practical for an endurance athlete"
+    ],
+    "task_description": "Write a compact, consice 1 day meal plan for an athlete",
+    "scenario": "Testing with an athlete with dietary restrictions (vegan endurance cyclist) requiring plant-based protein sources and nutrient timing for performance"
   }
 ]
