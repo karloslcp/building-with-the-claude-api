@@ -1,14 +1,17 @@
 [
   {
-    "task": "Parse an AWS S3 bucket name from an S3 URI (e.g., 's3://my-bucket/path/to/file.txt') and extract just the bucket name",
-    "format": "regex"
+    "task": "Parse an AWS S3 bucket name from a full S3 URI (e.g., 's3://my-bucket-name/path/to/object') and extract just the bucket name",
+    "format": "regex",
+    "solution_criteria": "Should correctly extract bucket names from S3 URIs with various path depths, handle bucket names with hyphens and numbers, and return only the bucket name without the s3:// protocol or path components"
   },
   {
-    "task": "Create a JSON policy document that allows an IAM user to read and list objects in a specific S3 bucket named 'my-data-bucket'",
-    "format": "json"
+    "task": "Create a Python function that takes an AWS IAM policy dictionary and returns a list of all AWS service actions (e.g., 's3:GetObject', 'dynamodb:Query') referenced in the policy's Statement actions",
+    "format": "python",
+    "solution_criteria": "Should handle both single action strings and arrays of actions, work with wildcard actions like 's3:*', return a deduplicated list, and handle edge cases where Action key might be missing"
   },
   {
-    "task": "Write a Python function that takes an AWS region code (e.g., 'us-east-1') and returns the corresponding region name (e.g., 'N. Virginia')",
-    "format": "python"
+    "task": "Generate a JSON template for an AWS CloudFormation parameter that accepts an EC2 instance type with validation constraints (t2.micro, t2.small, t3.micro, t3.small only), includes a description, and sets t2.micro as the default",
+    "format": "json",
+    "solution_criteria": "Should include proper AllowedValues constraint, have a clear Description field, set Default to t2.micro, include Type as String, and follow standard CloudFormation parameter syntax"
   }
 ]
