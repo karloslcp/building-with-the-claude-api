@@ -1,0 +1,315 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">3</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">4.3 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">33.3%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Testing with a high-endurance athlete (marathon runner) requiring 3000+ calories with emphasis on carbohydrate loading and sustained energy sources</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178 cm<br><strong>weight:</strong> 72 kg<br><strong>goal:</strong> Marathon preparation with carbohydrate loading for high-endurance performance requiring 3000+ calories<br><strong>restrictions:</strong> None</td>
+                <td class="criteria">• Meal plan totals 3000+ calories with emphasis on complex carbohydrates for sustained energy<br>• Includes 4-5 meals/snacks distributed throughout the day for consistent fueling<br>• Compact and concise format suitable for quick reference on race day</td>
+                <td class="output"><pre># Marathon Preparation Nutrition Plan
+
+## Daily Calorie Target: 3000-3500 calories
+**Macronutrient breakdown for endurance:**
+- **Carbohydrates: 55-60%** (1650-2100 cal) → 410-525g
+- **Protein: 15-17%** (450-595 cal) → 112-150g
+- **Fat: 20-25%** (600-875 cal) → 65-97g
+
+---
+
+## Sample Daily Meal Framework
+
+### Breakfast (600-700 cal)
+- Oatmeal (80g dry) with banana & honey
+- 2 slices whole grain toast with almond butter
+- Greek yogurt (150g)
+
+### Mid-Morning Snack (300-400 cal)
+- Energy bar or homemade granola
+- Fruit (apple, orange, or berries)
+- Nuts or nut butter
+
+### Lunch (800-900 cal)
+- Chicken or lean beef (150g)
+- Brown rice or pasta (200g cooked)
+- Vegetables (roasted or stir-fried)
+- Olive oil for cooking
+
+### Afternoon Snack (400-500 cal)
+- Sports drink or fruit juice
+- Rice cakes with jam
+- Dried fruit mix
+
+### Dinner (800-900 cal)
+- Fish or lean meat (150g)
+- Sweet potato or quinoa (150g)
+- Vegetables
+- Small salad with olive oil
+
+---
+
+## Carb-Loading (Last 3 days before race)
+Increase carbs to 70% of calories while reducing fiber to minimize GI issues.
+
+**Hydration:** 3-4 liters daily + electrolyte drink during training</pre></td>
+                <td class="score-col"><span class="score score-medium">7</span></td>
+                <td class="reasoning">The solution meets all three mandatory requirements: it includes daily caloric total (3000-3500), macronutrient breakdown (carbs 55-60%, protein 15-17%, fat 20-25%), and meals with portions and foods. However, the execution is inconsistent. While some items have exact portions (80g oatmeal, 150g yogurt, 150g protein), many are vague or presented as alternatives without specifics. The meal framework uses calorie ranges rather than exact totals, which undermines precision for an athlete's specific needs. The lack of meal timing is a notable gap for a 'quick reference' document. The solution is functional and addresses the core requirements but lacks the precision and specificity expected for an athlete's detailed meal plan.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a strength/power athlete (weightlifter) needing protein-focused meals with specific timing around workout windows for muscle recovery</td>
+                <td class="prompt-inputs"><strong>height:</strong> 180 cm<br><strong>weight:</strong> 90 kg<br><strong>goal:</strong> Muscle recovery and strength gains with pre/post-workout nutrition optimization<br><strong>restrictions:</strong> No dairy</td>
+                <td class="criteria">• Meal plan covers full day with 4-5 meals spaced appropriately<br>• Includes protein-focused meals with specific timing around workout window<br>• Respects no-dairy restriction throughout all meals<br>• Compact and concise format (suitable for quick reference)</td>
+                <td class="output"><pre># Nutrition Plan for Muscle Recovery & Strength Gains (Dairy-Free)
+
+## Daily Calorie & Macro Targets
+- **Calories**: ~2,700-3,000 kcal (adjust based on activity level)
+- **Protein**: 135-180g daily (1.5-2g per kg bodyweight)
+- **Carbs**: 300-360g (fuel for workouts)
+- **Fats**: 75-90g (hormone support)
+
+## Pre-Workout (1.5-2 hours before)
+- Oatmeal + banana + almond butter
+- Rice + chicken breast + vegetables
+- Toast + honey + turkey slices
+- Purpose: Sustained energy without digestive distress
+
+## Post-Workout (within 30-60 minutes)
+- **Protein + Fast Carbs** combination:
+  - Protein shake: whey isolate + rice cakes + berries
+  - Chicken + white rice + salt
+  - Tuna + sweet potato
+  - Lean beef + pasta
+
+## Protein Sources (Dairy-Free)
+- Chicken, turkey, lean beef, fish
+- Eggs (if tolerated) & egg whites
+- Legumes & lentils
+- Plant-based: tofu, tempeh, pea protein powder
+
+## Daily Meal Structure
+- 4-5 meals spread throughout the day
+- Each meal: 30-40g protein minimum
+- Include whole grains, vegetables, healthy fats (olive oil, nuts, avocado)
+
+## Consider
+- Creatine monohydrate supplementation
+- Adequate sleep (7-9 hours)
+- Hydration (3-4L daily)
+
+Would you like specific meal examples or recipes?</pre></td>
+                <td class="score-col"><span class="score score-low">2</span></td>
+                <td class="reasoning">While the solution demonstrates solid nutritional knowledge and respects all constraints, it fundamentally fails to deliver what was requested: a complete 1-day meal plan. The task explicitly asks for a 'meal plan' with specific meals, portions, and timing. The solution provides only a framework and suggestions rather than an actual day-by-day breakdown. Most critically, it violates all three mandatory requirements: (1) no daily caloric total verification, (2) no macronutrient breakdown showing how meals combine to meet targets, and (3) no specific meals with exact foods, portions, and timing - only generic examples. The solution reads more like nutritional guidelines than an actionable meal plan.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a mixed-sport athlete (soccer player) requiring balanced macro/micronutrients with flexibility for training session timing and intensity variations</td>
+                <td class="prompt-inputs"><strong>height:</strong> 183 cm<br><strong>weight:</strong> 78 kg<br><strong>goal:</strong> Optimize performance and recovery for soccer training with moderate intensity sessions in morning and evening<br><strong>restrictions:</strong> Vegetarian, no nuts</td>
+                <td class="criteria">• Meal plan covers all three meals plus pre/post-training snacks with appropriate timing around training sessions<br>• Includes balanced macronutrients (carbohydrates for energy, adequate protein for recovery, healthy fats) suitable for a 78kg athlete<br>• All meals and snacks are vegetarian and nut-free<br>• Plan is concise and practical, fitting on a single page or brief format</td>
+                <td class="output"><pre># Nutrition Plan for Soccer Performance
+
+## Daily Calorie Target
+**~2,400-2,600 kcal** (adjust based on training intensity)
+
+---
+
+## Meal Framework
+
+### Breakfast (Pre-morning training)
+- Oatmeal with berries + honey
+- Greek yogurt or cottage cheese
+- Whole grain toast with seeds
+- **Timing:** 60-90 min before training
+
+### Post-Morning Training Snack
+- Banana with peanut butter alternative (sunflower seed butter)
+- Or rice cakes + jam
+- Protein shake (whey/plant-based)
+
+### Lunch (Main meal)
+- **Protein:** Lentils, chickpeas, tofu, or paneer (120-140g)
+- **Carbs:** Brown rice, sweet potato, or quinoa (150-200g)
+- **Vegetables:** Mixed greens, broccoli, bell peppers
+- **Healthy fat:** Olive oil, seeds, avocado
+
+### Pre-Evening Training (1-2 hours before)
+- Banana or dates
+- Bagel or rice cakes
+- Light, easily digestible
+
+### Dinner (Post-evening training)
+- Similar to lunch
+- **Protein:** Eggs, beans, tempeh
+- **Carbs + vegetables**
+- Herbal tea to aid recovery
+
+### Evening Snack (Optional)
+- Cottage cheese
+- Whole grain crackers
+
+---
+
+## Key Nutrients to Prioritize
+
+| Nutrient | Daily Target | Sources |
+|----------|-------------|---------|
+| **Protein** | 110-130g | Yogurt, legumes, tofu, eggs, paneer |
+| **Carbs** | 300-350g | Oats, rice, potatoes, fruits |
+| **Healthy fats** | 55-65g | Olive oil, seeds, avocado |
+| **Iron** | 8mg+ | Lentils, spinach, fortified grains |
+| **Calcium** | 1,000mg+ | Yogurt, cheese, fortified plant milks |
+
+---
+
+## Hydration
+- 2.5-3L water daily
+- 500ml with electrolytes during/after intense training
+
+---
+
+**Adjust portions based on how you feel during training!**</pre></td>
+                <td class="score-col"><span class="score score-low">4</span></td>
+                <td class="reasoning">The solution meets the structural and dietary restriction criteria well, with proper meal timing and vegetarian/nut-free compliance. However, it fails a MANDATORY requirement: the task explicitly requires 'exact foods, portions, and timing.' While timing is provided, portions are missing (no grams, cups, or specific quantities for individual foods), and macronutrient breakdown is given as ranges rather than exact daily totals. The solution reads as a template rather than a concrete meal plan. A 78kg athlete needs specific portion guidance (e.g., '150g brown rice' not 'brown rice'), and exact daily macros (e.g., '125g protein, 325g carbs, 60g fat') not ranges. This is a significant gap in the mandatory requirements.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    

@@ -1,0 +1,49 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "72 kg",
+      "goal": "Marathon preparation with carbohydrate loading for high-endurance performance requiring 3000+ calories",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan totals 3000+ calories with emphasis on complex carbohydrates for sustained energy",
+      "Includes 4-5 meals/snacks distributed throughout the day for consistent fueling",
+      "Compact and concise format suitable for quick reference on race day"
+    ],
+    "task_description": "Write a compact, consice 1 day meal plan for an athlete",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring 3000+ calories with emphasis on carbohydrate loading and sustained energy sources"
+  },
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "90 kg",
+      "goal": "Muscle recovery and strength gains with pre/post-workout nutrition optimization",
+      "restrictions": "No dairy"
+    },
+    "solution_criteria": [
+      "Meal plan covers full day with 4-5 meals spaced appropriately",
+      "Includes protein-focused meals with specific timing around workout window",
+      "Respects no-dairy restriction throughout all meals",
+      "Compact and concise format (suitable for quick reference)"
+    ],
+    "task_description": "Write a compact, consice 1 day meal plan for an athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) needing protein-focused meals with specific timing around workout windows for muscle recovery"
+  },
+  {
+    "prompt_inputs": {
+      "height": "183 cm",
+      "weight": "78 kg",
+      "goal": "Optimize performance and recovery for soccer training with moderate intensity sessions in morning and evening",
+      "restrictions": "Vegetarian, no nuts"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus pre/post-training snacks with appropriate timing around training sessions",
+      "Includes balanced macronutrients (carbohydrates for energy, adequate protein for recovery, healthy fats) suitable for a 78kg athlete",
+      "All meals and snacks are vegetarian and nut-free",
+      "Plan is concise and practical, fitting on a single page or brief format"
+    ],
+    "task_description": "Write a compact, consice 1 day meal plan for an athlete",
+    "scenario": "Testing with a mixed-sport athlete (soccer player) requiring balanced macro/micronutrients with flexibility for training session timing and intensity variations"
+  }
+]
