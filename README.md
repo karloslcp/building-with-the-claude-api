@@ -83,17 +83,17 @@ uv add --dev jupyterlab ipykernel
 
 ## Course progress
 
-| # | Module | Notebooks | Key takeaway | Status |
-|---|--------|-----------|--------------|--------|
-| 1 | Accessing Claude with the API | `01-accessing-the-api/` | | ⬜ |
-| 2 | Prompt evaluation | `02-prompt-evaluation/` | | ⬜ |
-| 3 | Prompt engineering techniques | `03-prompt-engineering/` | | ⬜ |
-| 4 | Tool use with Claude | `04-tool-use/` | | ⬜ |
-| 5 | RAG and agentic search | `05-rag/` | | ⬜ |
-| 6 | Features of Claude | `06-features/` | | ⬜ |
-| 7 | Model Context Protocol | `07-mcp/` | | ⬜ |
-| 8 | Anthropic apps: Claude Code and computer use | `08-anthropic-apps/` | | ⬜ |
-| 9 | Agents and workflows | `09-agents-workflows/` | | ⬜ |
+| # | Module | Notebooks | Status |
+|---|--------|-----------|--------|
+| 1 | Accessing Claude with the API | [`01-accessing-the-api/`](01-accessing-the-api/) | ✅ |
+| 2 | Prompt evaluation | [`02-prompt-evaluation/`](02-prompt-evaluation/) | ✅ |
+| 3 | Prompt engineering techniques | `03-prompt-engineering/` | ⬜ |
+| 4 | Tool use with Claude | `04-tool-use/` | ⬜ |
+| 5 | RAG and agentic search | `05-rag/` | ⬜ |
+| 6 | Features of Claude | `06-features/` | ⬜ |
+| 7 | Model Context Protocol | `07-mcp/` | ⬜ |
+| 8 | Anthropic apps: Claude Code and computer use | `08-anthropic-apps/` | ⬜ |
+| 9 | Agents and workflows | `09-agents-workflows/` | ⬜ |
 
 ## Notes
 
